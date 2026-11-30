@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>esayinar — разбор тяжёлых прайсов и PDF с чертежами для 1С и маркетплейсов</title>
+  <meta name="description" content="Вытаскиваем каталоги из многостраничных PDF с чертежами и прайсов со слияниями — задачи, на которых обычный веб-чат теряет строки или выдумывает цифры.">
+  <link rel="canonical" href="https://esayinar.ru/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="esayinar — разбор тяжёлых прайсов и PDF с чертежами для 1С и маркетплейсов">
+  <meta property="og:description" content="Вытаскиваем каталоги из многостраничных PDF с чертежами и прайсов со слияниями — задачи, на которых обычный веб-чат теряет строки или выдумывает цифры.">
+  <meta property="og:url" content="https://esayinar.ru/">
+  <meta property="og:image" content="https://esayinar.ru/assets/iek-cad-clip.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>(function(){
+  var ATTR="data-theme", MODES=["day", "night"], KEY="theme.v1";
+  var LAT=55.0, THR=-0.1;
+  function solarAltDeg(date, latDeg){
+    var d=(date-Date.UTC(2000,0,1,12,0,0))/86400000;
+    var g=(357.529+0.98560028*d)*Math.PI/180;
+    var q=280.459+0.98564736*d;
+    var l=(q+1.915*Math.sin(g)+0.02*Math.sin(2*g))*Math.PI/180;
+    var e=(23.439-0.00000036*d)*Math.PI/180;
+    var sinDecl=Math.sin(e)*Math.sin(l);
+    var decl=Math.asin(sinDecl), cosDecl=Math.cos(decl);
+    var gmst=(18.697374558+24.06570982441908*d)%24;
+    var ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l))*12/Math.PI;
+    var h=((gmst-ra)*15)*Math.PI/180;
+    var latR=latDeg*Math.PI/180;
+    return Math.asin(Math.sin(latR)*sinDecl+Math.cos(latR)*cosDecl*Math.cos(h));
+  }
+  function resolve(){
+    try{var s=localStorage.getItem(KEY); if(s&&MODES.indexOf(s)!==-1) return s;}catch(e){}
+    return solarAltDeg(new Date(), LAT) >= THR ? MODES[0] : MODES[1];
+  }
+  function apply(){ document.documentElement.setAttribute(ATTR, resolve()); }
+  apply();
+  window.__applyTheme=apply;
+  setInterval(apply, 300000);
+})();</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand-name" href="#top" id="top">esayinar</a>
+      <div class="nav-row">
+        <a class="nav-link" href="#examples">Разборы</a>
+        <a class="nav-link" href="#rates">Условия</a>
+        <a class="nav-link" href="mailto:azrozet@gmail.com?subject=%D0%9F%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B5%2010%20%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D0%B9%20%D0%B8%D0%B7%20%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0">azrozet@gmail.com</a>
+        <button id="themeToggle" type="button" class="theme-toggle" aria-label="Авто по солнцу — переключить">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro">
+      <div class="wrap">
+        <h1>Тяжелые прайсы и PDF с чертежами — в чистые таблицы без вымысла</h1>
+        <p class="lead">
+          Простые таблицы на сотню строк быстрее прогнать через обычный чат. Мы берем то, на чем он теряет товары или додумывает характеристики: PDF со схемами, 25-листовые прайсы со слияниями и файлы на 20 000+ строк. Всё, чего нет у поставщика, отмечаем знаком ⊥.
+        </p>
+        <div class="action-line">
+          <a class="btn-solid" href="https://t.me/stasazaryarozet" rel="noopener">Проверить 10 строк в @stasazaryarozet</a>
+          <a class="inline-action" href="mailto:azrozet@gmail.com?subject=%D0%9F%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B5%2010%20%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D0%B9%20%D0%B8%D0%B7%20%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0">или прислать файл на azrozet@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="examples" class="block-section">
+      <div class="wrap">
+        <h2>Три реальных разбора и готовые файлы Excel</h2>
+        <p class="section-lead">Откройте любой файл ниже в Excel: листы очищены от служебных пометок, непроверенные поля выделены знаком ⊥.</p>
+        <article class="specimen">  <div class="specimen-rail">    <span class="specimen-num">01</span>    <div class="specimen-source">IEK UNION · PDF 96 стр. + чертежи</div>    <a class="specimen-dl" href="downloads/iek-katalog.xlsx" download>      <span class="specimen-dl-name">iek-katalog.xlsx</span>      <span class="specimen-dl-size">20,0 КБ</span>    </a>  </div>  <div class="specimen-main">    <h3>Габариты со схем и сверка опечаток в таблицах</h3>    <div class="contrast-dl">      <div class="contrast-item"><span class="contrast-k contrast-k-bad">Веб-чат:</span>В чате строки 96-страничного PDF теряются, кириллица остается в кодах «1Р», а размеры с чертежей приходится вводить вручную или чат их выдумывает.</div>      <div class="contrast-item"><span class="contrast-k contrast-k-ok">Итог:</span>Выгрузили 75 артикулов, поймали опечатку тока «20 А вместо 16 А», по чертежам 13 моделей снято полностью и 1 с обрезанной высотой честно отмечена знаком ⊥. Ошибок загрузки — 0.</div>    </div>    <div class="cad-frame"><picture><source srcset="assets/iek-cad-clip.webp" type="image/webp"><img src="assets/iek-cad-clip.png" width="1200" height="558" alt="Чертёж ВДТ 2P и ВДТ 4P из каталога IEK с обрезанной цифрой высоты справа" loading="lazy"></picture></div>  </div></article>
+<article class="specimen">  <div class="specimen-rail">    <span class="specimen-num">02</span>    <div class="specimen-source">VALTEC · Excel 25 вкладок</div>    <a class="specimen-dl" href="downloads/valtec-katalog.xlsx" download>      <span class="specimen-dl-name">valtec-katalog.xlsx</span>      <span class="specimen-dl-size">9,0 КБ</span>    </a>  </div>  <div class="specimen-main">    <h3>Разворачивание слияний: 3 014 пустых строк из 4 248</h3>    <div class="contrast-dl">      <div class="contrast-item"><span class="contrast-k contrast-k-bad">Веб-чат:</span>Из 4 248 позиций 71% строк вообще не содержат названия в ячейке из-за 2 739 вертикальных объединений. Чат и прямой импорт оставляют их пустыми.</div>      <div class="contrast-item"><span class="contrast-k contrast-k-ok">Итог:</span>Восстановили названия из объединений на всех листах, разбили диаметр 3/4″, тип резьбы ВР / ВР–НР и длину бухты из суффикса артикула.</div>    </div>    <div class="ledger-table"><div class="ledger-row"><div class="ledger-sku">VT.214.N.05</div><div class="ledger-old">Было: (пусто в объединенной ячейке), 3/4″</div><div class="ledger-new">Стало: Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней резьбой 3/4″ · 777 ₽</div></div>
+<div class="ledger-row"><div class="ledger-sku">VT.214.N.06</div><div class="ledger-old">Было: (пусто в объединенной ячейке), 1″</div><div class="ledger-new">Стало: Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней резьбой 1″ · 1263 ₽</div></div>
+<div class="ledger-row"><div class="ledger-sku">VT.214.N.07</div><div class="ledger-old">Было: (пусто в объединенной ячейке), 1 1/4″</div><div class="ledger-new">Стало: Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней резьбой 1 1/4″ · 2467 ₽</div></div></div>  </div></article>
+<article class="specimen">  <div class="specimen-rail">    <span class="specimen-num">03</span>    <div class="specimen-source">EKF · 20 931 строк · 4,9 МБ</div>    <a class="specimen-dl" href="downloads/ekf-katalog.xlsx" download>      <span class="specimen-dl-name">ekf-katalog.xlsx</span>      <span class="specimen-dl-size">8,5 КБ</span>    </a>  </div>  <div class="specimen-main">    <h3>Поточный разбор крупного прайса в фильтры 1С и сайта</h3>    <div class="contrast-dl">      <div class="contrast-item"><span class="contrast-k contrast-k-bad">Веб-чат:</span>Файл с формулами =SUM в верхних строках и слитными описаниями не помещается в окно веб-чата: структура столбцов сбивается, а часть строк обрывается.</div>      <div class="contrast-item"><span class="contrast-k contrast-k-ok">Итог:</span>Разобрали 20 828 товаров целиком: убрали служебную шапку, вынесли серию, полюса, ток и кА → А в отдельные столбцы, сохранили ссылки на сертификаты.</div>    </div>    <div class="ledger-table"><div class="ledger-row"><div class="ledger-sku">Строки 1–11</div><div class="ledger-old">Было: Формулы =SUM и контакты шапки</div><div class="ledger-new">Стало: Отфильтровано без сдвигов таблицы</div></div>
+<div class="ledger-row"><div class="ledger-sku">mcb6-1-10B-av</div><div class="ledger-old">Было: Выключатель автоматический AV-6 1P 10A (B) 6kA EKF AVERES</div><div class="ledger-new">Стало: AVERES, 1P, 10 А, КЗ 6000 А, 1 105.10 ₽</div></div>
+<div class="ledger-row"><div class="ledger-sku">mcb6-1-16B-av</div><div class="ledger-old">Было: Выключатель автоматический AV-6 1P 16A (B) 6kA EKF AVERES</div><div class="ledger-new">Стало: AVERES, 1P, 16 А, КЗ 6000 А, 1 034.77 ₽</div></div>
+<div class="ledger-row"><div class="ledger-sku">mcb6-1-01B-av</div><div class="ledger-old">Было: Выключатель автоматический AV-6 1P 1A (B) 6kA EKF AVERES</div><div class="ledger-new">Стало: AVERES, 1P, 1 А, КЗ 6000 А, 1 686.54 ₽</div></div></div>  </div></article>
+      </div>
+    </section>
+
+    <section id="rates" class="block-section">
+      <div class="wrap">
+        <h2>Условия и расценки</h2>
+        <p class="section-lead">Стоимость фиксируем в переписке после бесплатной пробы 10 самых сложных строк вашего файла.</p>
+        <div class="rate-trial"><strong>Проба 10 сложных строк — 0 ₽, до 24 часов:</strong> Берем самые капризные позиции вашего файла — чертежи, слияния, кривые единицы — и собираем в ваш шаблон до оплаты.</div>
+        <div class="rate-table">
+          <div class="rate-row">  <div><div class="rate-price">4 000 ₽</div><div class="rate-time">1⁠–⁠2 рабочих дня</div></div>  <div class="rate-title">Сложный PDF или прайс со слияниями</div>  <div class="rate-note">PDF от 50 стр. или прайс до 5 000 позиций со скрытыми объединениями ячеек, проверкой словарей и пометкой ⊥.</div></div>
+<div class="rate-row">  <div><div class="rate-price">12 000 ₽</div><div class="rate-time">3⁠–⁠5 рабочих дней</div></div>  <div class="rate-title">Технический каталог до 500 позиций под ключ</div>  <div class="rate-note">Снятие габаритов со схем и чертежей из PDF, перекрестная сверка таблиц и паспортов, лист спорных значений ⊥.</div></div>
+<div class="rate-row">  <div><div class="rate-price">от 30 000 ₽</div><div class="rate-time">от 5 рабочих дней</div></div>  <div class="rate-title">Постоянный разбор прайсов 20 000+ строк</div>  <div class="rate-note">Фиксируем правила парсинга по пробе (без трат на каждую строку), считаем дельту обновлений (+новые / -снятые / цены / новые ⊥) и грузим в 1С, Битрикс, Ozon и WB.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block-section">
+      <div class="wrap">
+        <div class="notes-grid">
+          <div class="note-col"><h3>Зачем в таблице знак ⊥ и как вы не теряете точность на 20 000+ строк?</h3><p>Правила разбора и нормализации строятся по пробе и закрытым справочникам, а затем выполняются детерминированно по всему файлу; кросс-аудит и зрение идут на чертежи и спорные строки. Если у поставщика нет кода или обрезан размер, ставим ⊥ и никогда не додумываем цифры.</p></div>
+<div class="note-col"><h3>Под какие системы выгружаете и как устроены обновления?</h3><p>Под шаблон Ozon, WB, 1С, Битрикс или МоегоСклада: колонки и типы проверяются уже на бесплатных 10 строках. Для регулярных прайсов считаем точный diff к прошлой выгрузке — меняются только затронутые позиции. Работаем только в переписке.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 esayinar, esayinar.ru</div>
+      <div class="footer-links">
+        <a href="https://t.me/stasazaryarozet" rel="noopener">Telegram @stasazaryarozet</a>
+        <a href="mailto:azrozet@gmail.com?subject=%D0%9F%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B5%2010%20%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D0%B9%20%D0%B8%D0%B7%20%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0">azrozet@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
